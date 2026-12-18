@@ -1,0 +1,24 @@
+# Linen (dark) — Ghostty / cmux theme matching tmux/tmux.conf and the GNOME Terminal profile.
+# Apply in cmux: `cmux themes set Linen` (or `theme = Linen` in Ghostty config).
+background = #211f1b
+foreground = #e9e3d8
+cursor-color = #e0874f
+cursor-text = #211f1b
+selection-background = #3a362f
+selection-foreground = #e9e3d8
+palette = 0=#2e3436
+palette = 1=#e0705f
+palette = 2=#8cbf7f
+palette = 3=#c4a000
+palette = 4=#3465a4
+palette = 5=#75507b
+palette = 6=#06989a
+palette = 7=#d3d7cf
+palette = 8=#6b6459
+palette = 9=#ea8a7a
+palette = 10=#a6d49a
+palette = 11=#fce94f
+palette = 12=#729fcf
+palette = 13=#ad7fa8
+palette = 14=#34e2e2
+palette = 15=#eeeeec

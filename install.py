@@ -80,6 +80,7 @@ tasks = {
     '~/.config/pudb/pudb.cfg' : 'config/pudb/pudb.cfg',
     '~/.config/fsh/wook.ini' : 'config/fsh/wook.ini',
     '~/.claude/themes/linen.json' : 'config/claude/themes/linen.json',
+    '~/.config/ghostty/themes/Linen' : 'config/ghostty/themes/Linen',
 
     # pip and python
     #'~/.pip/pip.conf' : 'pip/pip.conf',
