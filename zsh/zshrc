@@ -9,13 +9,31 @@
 # % repeat 3 {time zsh -i -c exit}
 
 
-# Default prompt host color for pure theme and tmux statusbar.
-# You may want to have different color per machine (use ANSI color name or xterm color codes [0-255]).
+# Per-machine host color for the prompt and the tmux statusbar (session block),
+# so you can tell at a glance which machine a shell / tmux session lives on.
+# Value: xterm-256 color number. Empty = linen-dark accent (#e0874f), used by this desktop.
 #   - https://upload.wikimedia.org/wikipedia/commons/1/15/Xterm_256color_chart.svg
-# The PROMPT_HOST_COLOR variable can be inherited from a parent shell, tmux, or SSH session.
-if [[ -z "$PROMPT_HOST_COLOR" ]]; then
-  export PROMPT_HOST_COLOR="6"  # cyan
-fi
+# Override per machine in ~/.zshrc.local (e.g. `export PROMPT_HOST_COLOR=110`).
+# NOTE: tmux reads this when its server starts; run `tmux kill-server` after changing it.
+case "${HOST%%.*}" in
+  ccw|ccw-lab) PROMPT_HOST_COLOR=""    ;;  # this desktop: linen orange
+  bayes)       PROMPT_HOST_COLOR="110" ;;  # steel blue   #87afd7
+  cauchy)      PROMPT_HOST_COLOR="73"  ;;  # teal         #5fafaf
+  dirac)       PROMPT_HOST_COLOR="139" ;;  # mauve        #af87af
+  euclid)      PROMPT_HOST_COLOR="108" ;;  # sage         #87af87
+  fermat)      PROMPT_HOST_COLOR="180" ;;  # tan          #d7af87
+  gauss)       PROMPT_HOST_COLOR="174" ;;  # dusty rose   #d78787
+  hilbert)     PROMPT_HOST_COLOR="146" ;;  # lavender     #afafd7
+  iu)          PROMPT_HOST_COLOR="175" ;;  # pink         #d787af
+  jarvis)      PROMPT_HOST_COLOR="152" ;;  # pale cyan    #afd7d7
+  knuth)       PROMPT_HOST_COLOR="143" ;;  # khaki        #afaf5f
+  laplace)     PROMPT_HOST_COLOR="104" ;;  # periwinkle   #8787d7
+  markov)      PROMPT_HOST_COLOR="151" ;;  # mint         #afd7af
+  newton)      PROMPT_HOST_COLOR="181" ;;  # rose beige   #d7afaf
+  nuc)         PROMPT_HOST_COLOR="109" ;;  # grey teal    #87afaf
+  *)           PROMPT_HOST_COLOR="246" ;;  # unknown machine: neutral grey
+esac
+export PROMPT_HOST_COLOR
 
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]

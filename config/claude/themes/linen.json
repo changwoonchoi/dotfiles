@@ -1,0 +1,16 @@
+{
+  "name": "Linen (muted dark)",
+  "base": "dark",
+  "overrides": {
+    "diffAdded": "#2b4a2d",
+    "diffAddedWord": "#3f6e42",
+    "diffAddedDimmed": "#26362a",
+    "diffRemoved": "#552c2b",
+    "diffRemovedWord": "#80403b",
+    "diffRemovedDimmed": "#3a2827",
+    "userMessageBackground": "#3a362f",
+    "success": "#8cbf7f",
+    "error": "#e0705f",
+    "promptBorder": "#5a544a"
+  }
+}

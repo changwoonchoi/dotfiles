@@ -173,6 +173,11 @@ export PYTHONSTARTUP=$HOME/.pythonrc.py
 # Disable dot files in archive
 export COPYFILE_DISABLE=true
 
+# Claude Code clamps colors to 256 inside tmux unless told otherwise.
+# Our tmux.conf passes 24-bit color through (terminal-overrides Tc), so allow truecolor;
+# needed for the muted custom theme in ~/.claude/themes/linen.json.
+export CLAUDE_CODE_TMUX_TRUECOLOR=1
+
 if [ -f "$HOME/.zshenv.local" ]; then
   source "$HOME/.zshenv.local"
 fi
